@@ -3,7 +3,7 @@ backend:
   repo: Swandip7/BioCodec
   branch: main
   # REPLACE with the address of your Netlify site (used only for GitHub login), e.g. biocodec-login.netlify.app
-  site_domain: REPLACE-WITH-YOUR-NETLIFY-SITE.netlify.app
+  site_domain: hilarious-unicorn-4bff1e.netlify.app
 
 locale: en
 site_url: https://swandip7.github.io/BioCodec
