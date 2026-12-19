@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "title": "Decision-Safe ECG Denoising",
+      "status": "In Development · Confidential",
+      "description": "Developing a risk-aware ECG denoising framework designed to improve signal quality while preserving diagnostic information."
+    },
+    {
+      "title": "Task-Aware ECG Denoising",
+      "status": "In Development · Confidential",
+      "description": "Developing a task-aware denoising framework to investigate how signal preprocessing affects downstream diagnostic performance."
+    },
+    {
+      "title": "Personalized Cardiovascular Digital Twin",
+      "status": "Manuscript in Preparation · Confidential",
+      "description": "Developing a physiology-aware digital twin framework for continuous, personalized cardiovascular monitoring using wearable biosignals."
+    }
+  ]
+}

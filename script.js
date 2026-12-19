@@ -19,22 +19,18 @@ const FORMS = {
   }
 };
 
-/* ========= DATA ========= */
-const PUBS = [
-  { t: "J", title: "Adaptive Digital Filtering and TreeSHAP Feature Selection for Non-Invasive Diabetes Classification from Photoplethysmography Signals", authors: "S. Singha, A. Chowdhury", venue: "Discover Artificial Intelligence, 2026", link: "https://link.springer.com/article/10.1007/s44163-026-01871-3" },
-  { t: "C", title: "1D-CNN-Based Denoising of PPG Signals for Preserving Heart Rate Variability Information", authors: "S. Singha, A. Chowdhury, R. C. C. Cheung, M. H. Chowdhury", venue: "IEEE ICEIC, 2026 · oral presentation", link: "https://ieeexplore.ieee.org/document/11386050/" },
-  { t: "C", title: "MIT-BIH ECG Arrhythmia Multi-Class Classification Using AdamW-Optimized Deep Ensembles with SMOTE-Based Sampling", authors: "S. Singha, A. Saha, et al.", venue: "IEEE QPAIN, 2026 · oral presentation", link: "https://ieeexplore.ieee.org/document/11545563" },
-  { t: "P", title: "MoWaveQFormer: A Motion-Conditioned Quality-Gated Transformer for Smartphone-Based PPG Heart Rate Estimation", authors: "S. Singha, R. B. Reza, S. R. Sabuj", venue: "arXiv:2609.16248, 2026", link: "https://arxiv.org/abs/2609.16248" },
-  { t: "U", title: "BAFF-ECG: SNR-Conditioned ECG Denoising via Dirichlet Filter Fusion and Residual Gating", authors: "S. Singha, A. Chowdhury", venue: "Under review at Measurement", link: "" },
-  { t: "U", title: "Photoplethysmography-based glucose estimation with feature selection", authors: "S. Singha, A. Chowdhury", venue: "Under review at PLOS One", link: "" },
-  { t: "U", title: "CEF: Classical Estimator Fusion for 5G NR SNR Estimation Under RF Impairments", authors: "S. Singha, A. Chowdhury", venue: "Under review at IEEE WIRELESS COMMUNICATIONS LETTERS", link: "" }
-];
+/* ========= DATA =========
+   Publications, people and projects now live in the /data folder
+   (data/publications.json, data/people.json, data/projects.json)
+   and are edited from the website at /admin. */
 const LABEL = { J: "Journal", C: "Conf.", P: "Preprint", U: "Review" };
 
 /* ========= HELPERS ========= */
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const E = s => esc(String(s ?? ""));
+const loadJSON = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(url); return r.json(); });
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const yrEl = $("#yr"); if (yrEl) yrEl.textContent = new Date().getFullYear();
@@ -52,14 +48,110 @@ $$("[data-link]").forEach(a => { const u = SOCIAL[a.dataset.link]; if (u) { a.hr
 /* ========= PUBLICATIONS ========= */
 const pubs = $("#pubs");
 if (pubs) {
+  let PUBS = [];
   const renderPubs = (f = "all") => {
-    pubs.innerHTML = PUBS.filter(p => f === "all" || p.t === f).map((p, i) =>
-            `<li class="glass" style="animation-delay:${i * 60}ms"><span class="tag ${p.t}">${LABEL[p.t]}</span><h3>${esc(p.title)}</h3><span class="m">${esc(p.authors)}</span><span class="m">${esc(p.venue)}${p.link ? ` · <a href="${p.link}" target="_blank" rel="noopener" class="pub-link">Read</a>` : ""}</span></li>`
+    pubs.innerHTML = PUBS.filter(p => f === "all" || p.type === f).map((p, i) =>
+            `<li class="glass" style="animation-delay:${i * 60}ms"><span class="tag ${E(p.type)}">${E(LABEL[p.type] || "")}</span><h3>${E(p.title)}</h3><span class="m">${E(p.authors)}</span><span class="m">${E(p.venue)}${p.link ? ` · <a href="${E(p.link)}" target="_blank" rel="noopener" class="pub-link">Read</a>` : ""}</span></li>`
     ).join("");
   };
-  renderPubs();
+  loadJSON("data/publications.json")
+    .then(d => { PUBS = d.items || []; renderPubs($(".chip.on")?.dataset.f || "all"); })
+    .catch(() => { pubs.innerHTML = `<li class="glass"><h3>Publications could not be loaded. Please refresh the page.</h3></li>`; });
   $$(".chip").forEach(c => c.addEventListener("click", () => { $$(".chip").forEach(x => x.classList.remove("on")); c.classList.add("on"); renderPubs(c.dataset.f); }));
 }
+
+/* ========= PEOPLE ========= */
+const peopleList = $("#people-list");
+if (peopleList) {
+  const GROUP_ORDER = ["Founder", "Faculty Advisors", "Graduate Researchers", "Undergraduate Researchers", "Collaborators", "Alumni"];
+  const lines = t => E(t).split(/\r?\n/).map(s => s.trim()).filter(Boolean).join("<br>");
+  const card = p => {
+    const cls = p.affiliation_style === false ? "person-meta" : "person-meta affiliation";
+    const info = (p.details || []).filter(t => t && t.trim()).map(t => `<p class="${cls}">${lines(t)}</p>`).join("");
+    const lk = (p.links || []).filter(l => l && l.url);
+    return `<article class="person-card">` +
+      (p.photo ? `<img class="person-photo" src="${E(p.photo)}" alt="${E(p.name)}">` : "") +
+      `<div class="person-info"><h3>${E(p.name)}</h3>` +
+      (p.role ? `<p class="person-meta role">${E(p.role)}</p>` : "") +
+      info +
+      (p.project ? `<span class="person-project">${E(p.project)}</span>` : "") +
+      (lk.length ? `<p class="person-links">${lk.map(l => `<a href="${E(l.url)}" target="_blank" rel="noopener">${E(l.label)}</a>`).join("")}</p>` : "") +
+      `</div></article>`;
+  };
+  loadJSON("data/people.json").then(d => {
+    const all = d.members || [];
+    const groups = [...GROUP_ORDER, ...new Set(all.map(m => m.group).filter(g => g && !GROUP_ORDER.includes(g)))];
+    peopleList.innerHTML = groups.map(g => {
+      const m = all.filter(x => x.group === g);
+      return m.length ? `<div class="people-group"><h3 class="people-heading">${E(g)}</h3><div class="people-row">${m.map(card).join("")}</div></div>` : "";
+    }).join("");
+  }).catch(() => { peopleList.innerHTML = `<p class="sub">People could not be loaded. Please refresh the page.</p>`; });
+}
+
+/* ========= PROJECTS ========= */
+const projList = $("#projects-list");
+if (projList) {
+  loadJSON("data/projects.json").then(d => {
+    projList.innerHTML = (d.items || []).map(p =>
+      `<article class="card glass proj-card"><h3>${E(p.title)}</h3>` +
+      (p.status ? `<p class="proj-status">${E(p.status)}</p>` : "") +
+      `<p>${E(p.description)}</p></article>`).join("");
+  }).catch(() => { projList.innerHTML = `<p class="sub">Projects could not be loaded. Please refresh the page.</p>`; });
+}
+
+/* ========= PAGE TEXT (home, about, research, join, contact) =========
+   The text already written in each HTML page is the fallback. If data/<page>.json
+   loads, it replaces that text. Edit it from the website at /admin. */
+const setText = (sel, v) => { const el = $(sel); if (el && typeof v === "string" && v.trim()) el.textContent = v.trim(); };
+const setBtn = (sel, text, href) => { const a = $(sel); if (!a) return; if (text && text.trim()) a.textContent = text.trim(); if (href && href.trim()) a.setAttribute("href", href.trim()); };
+const ICONS = {
+  wave: '<svg viewBox="0 0 48 48"><path d="M2 26h8l4-14 6 28 5-20 4 6h17" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  check: '<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 25l7 7 13-15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  heart: '<svg viewBox="0 0 48 48"><path d="M24 43C10 32 6 24 6 17a9 9 0 0 1 18-2 9 9 0 0 1 18 2c0 7-4 15-18 26z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>',
+  attention: '<svg viewBox="0 0 48 48"><rect x="6" y="6" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><rect x="26" y="26" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M22 14h10v12M26 34H16V22" fill="none" stroke="currentColor" stroke-width="3"/></svg>',
+  spark: '<svg viewBox="0 0 48 48"><path d="M24 4l5 15 15 5-15 5-5 15-5-15-15-5 15-5z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>'
+};
+const pageData = (sel, file, apply) => { if ($(sel)) loadJSON(file).then(apply).catch(() => { /* keep the text already in the HTML */ }); };
+
+pageData("#home", "data/home.json", d => {
+  setText(".hero .kicker", d.kicker);
+  const spans = $$(".hero h1 span");
+  [d.headline_1, d.headline_2, d.headline_highlight].forEach((v, i) => { if (spans[i] && v && v.trim()) spans[i].textContent = v.trim(); });
+  setText(".hero .lead", d.lead);
+  setBtn(".hero .actions .btn.primary", d.primary_button_text, d.primary_button_link);
+  setBtn(".hero .actions .btn.ghost", d.secondary_button_text, d.secondary_button_link);
+});
+
+pageData("#about", "data/about.json", d => {
+  const box = $("#about .about-text"); if (!box) return;
+  setText("#about .about-text .sub", d.intro);
+  $$("p:not(.sub)", box).forEach(p => p.remove());
+  (d.paragraphs || []).filter(t => t && t.trim()).forEach(t => { const p = document.createElement("p"); p.textContent = t.trim(); box.appendChild(p); });
+});
+
+pageData("#research", "data/research.json", d => {
+  setText("#research .sub", d.intro);
+  const grid = $("#research .grid"); if (!grid || !(d.cards || []).length) return;
+  grid.innerHTML = d.cards.map(c => `<article class="card glass">${ICONS[c.icon] || ICONS.spark}<h3>${E(c.title)}</h3><p>${E(c.text)}</p></article>`).join("");
+});
+
+pageData("#join", "data/join.json", d => {
+  setText("#join .sub", d.intro);
+  setText("#join .roles-head", d.roles_heading);
+  const ul = $("#join .roles"); if (!ul || !(d.roles || []).length) return;
+  ul.innerHTML = d.roles.map(r => `<li class="glass"><h3>${E(r.title)}</h3><p>${E(r.description)}</p></li>`).join("");
+});
+
+pageData("#contact", "data/contact.json", d => {
+  setText("#contact .sub", d.intro);
+  const ul = $("#contact .contact-list"); if (!ul || !(d.items || []).length) return;
+  ul.innerHTML = d.items.map(i => {
+    const href = (i.link || "").trim();
+    const ext = /^https?:/i.test(href) ? ` target="_blank" rel="noopener"` : "";
+    const val = href ? `<a href="${E(href)}"${ext} class="contact-value">${E(i.value)}</a>` : `<span class="contact-value">${E(i.value)}</span>`;
+    return `<li class="glass"><span class="contact-label">${E(i.label)}</span>${val}</li>`;
+  }).join("");
+});
 
 /* ========= SCROLL REVEAL ========= */
 const rv = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); rv.unobserve(e.target); } }), { threshold: .12 });

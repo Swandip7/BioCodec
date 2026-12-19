@@ -1,0 +1,8 @@
+{
+  "intro": "For research inquiries, collaborations, publication-related questions, or other academic matters, please get in touch.",
+  "items": [
+    { "label": "Email", "value": "swandip.singha@gmail.com", "link": "mailto:swandip.singha@gmail.com" },
+    { "label": "WhatsApp", "value": "+880 1305 98969", "link": "https://wa.me/880130598969" },
+    { "label": "Location", "value": "Chattogram, Bangladesh", "link": "" }
+  ]
+}

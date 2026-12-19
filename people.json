@@ -1,0 +1,90 @@
+{
+  "members": [
+    {
+      "name": "Swandip Singha",
+      "group": "Founder",
+      "photo": "assets/swandip.png",
+      "role": "Undergraduate Researcher",
+      "details": ["EEE, CUET", "Research Assistant, Sabuj Lab\nResearch Intern, ELITE Lab.AI"],
+      "affiliation_style": true,
+      "project": "",
+      "links": [
+        { "label": "Scholar", "url": "https://scholar.google.com/citations?user=nzGT804AAAAJ&hl=en" },
+        { "label": "GitHub", "url": "https://github.com/Swandip7" },
+        { "label": "LinkedIn", "url": "https://www.linkedin.com/in/swandip-singha-555528326/" }
+      ]
+    },
+    {
+      "name": "Dr. Saifur Rahman Sabuj",
+      "group": "Faculty Advisors",
+      "photo": "assets/sabuj.png",
+      "role": "Faculty Advisor",
+      "details": ["Associate Professor, BRAC University\nFormer Brain Pool Research Fellow, Hanyang University"],
+      "affiliation_style": true,
+      "project": "",
+      "links": [
+        { "label": "Scholar", "url": "https://scholar.google.com/citations?user=hSocsGoAAAAJ&hl=en" }
+      ]
+    },
+    {
+      "name": "Aditta Chowdhury",
+      "group": "Faculty Advisors",
+      "photo": "assets/aditta.jpg",
+      "role": "Faculty Advisor",
+      "details": ["Assistant Professor, CUET\nFormer Ph.D. Researcher, Virginia Tech, Blacksburg, Virginia, USA"],
+      "affiliation_style": true,
+      "project": "",
+      "links": [
+        { "label": "Scholar", "url": "https://scholar.google.com/citations?user=ZUOjH-MAAAAJ&hl=en" }
+      ]
+    },
+    {
+      "name": "Afif Hossain Irfan",
+      "group": "Faculty Advisors",
+      "photo": "assets/afif.png",
+      "role": "Faculty Advisor",
+      "details": ["Lecturer, IIUC\nResearch Mentor, CI Lab"],
+      "affiliation_style": true,
+      "project": "",
+      "links": [
+        { "label": "Scholar", "url": "https://scholar.google.com/citations?hl=en&user=FvksBSwAAAAJ&view_op=list_works" }
+      ]
+    },
+    {
+      "name": "Rifat Bin Reza",
+      "group": "Graduate Researchers",
+      "photo": "assets/rifat.jpeg",
+      "role": "Graduate Researcher",
+      "details": ["EEE, BRAC University\nResearch Assistant, Sabuj Lab"],
+      "affiliation_style": false,
+      "project": "Personalized Cardiovascular Digital Twin",
+      "links": [
+        { "label": "Scholar", "url": "https://scholar.google.com/citations?user=U7HsBd4AAAAJ&hl=en&oi=ao" }
+      ]
+    },
+    {
+      "name": "Md. Saidul Islam",
+      "group": "Undergraduate Researchers",
+      "photo": "assets/saidul.jpeg",
+      "role": "Undergraduate Researcher",
+      "details": ["EEE, CUET\nResearch Assistant, BioCodec Lab"],
+      "affiliation_style": true,
+      "project": "Decision-Safe ECG Denoising",
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/saidulislam00" }
+      ]
+    },
+    {
+      "name": "Pranta Dhar",
+      "group": "Undergraduate Researchers",
+      "photo": "assets/pranta.jpeg",
+      "role": "Undergraduate Researcher",
+      "details": ["CSE, IIUC\nResearch Assistant, Foundry Lab"],
+      "affiliation_style": false,
+      "project": "Task-Aware ECG Denoising",
+      "links": [
+        { "label": "Scholar", "url": "https://scholar.google.com/citations?user=ONsqg64AAAAJ&hl=en&oi=ao" }
+      ]
+    }
+  ]
+}
