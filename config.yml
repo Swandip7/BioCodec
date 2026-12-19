@@ -1,0 +1,195 @@
+backend:
+  name: github
+  repo: Swandip7/BioCodec
+  branch: main
+  # REPLACE with the address of your Netlify site (used only for GitHub login), e.g. biocodec-login.netlify.app
+  site_domain: REPLACE-WITH-YOUR-NETLIFY-SITE.netlify.app
+
+locale: en
+site_url: https://swandip7.github.io/BioCodec
+display_url: https://swandip7.github.io/BioCodec
+
+# Uploaded photos go into the existing "assets" folder
+media_folder: "assets"
+public_folder: "assets"
+
+collections:
+  # ======================== PAGES (text on each page) ========================
+  - name: pages
+    label: "Pages"
+    files:
+
+      - name: home
+        label: "Home page"
+        file: "data/home.json"
+        format: json
+        fields:
+          - { label: "Small line above the headline", name: kicker, widget: string }
+          - { label: "Headline - line 1", name: headline_1, widget: string }
+          - { label: "Headline - line 2", name: headline_2, widget: string }
+          - { label: "Headline - highlighted line (coloured)", name: headline_highlight, widget: string }
+          - { label: "Intro paragraph", name: lead, widget: text }
+          - { label: "Main button - text", name: primary_button_text, widget: string }
+          - { label: "Main button - page", name: primary_button_link, widget: string, hint: "Example: research.html" }
+          - { label: "Second button - text", name: secondary_button_text, widget: string }
+          - { label: "Second button - page", name: secondary_button_link, widget: string, hint: "Example: join.html" }
+
+      - name: about
+        label: "About page"
+        file: "data/about.json"
+        format: json
+        fields:
+          - { label: "Opening sentence (large text)", name: intro, widget: text }
+          - label: "Paragraphs"
+            name: paragraphs
+            widget: list
+            label_singular: "Paragraph"
+            field: { label: "Text", name: text, widget: text }
+
+      - name: research
+        label: "Research page"
+        file: "data/research.json"
+        format: json
+        fields:
+          - { label: "Intro text", name: intro, widget: text }
+          - label: "Research areas (cards)"
+            name: cards
+            widget: list
+            label_singular: "Card"
+            summary: "{{fields.title}}"
+            fields:
+              - label: "Icon"
+                name: icon
+                widget: select
+                default: "spark"
+                options:
+                  - { label: "Pulse wave", value: "wave" }
+                  - { label: "Tick in circle", value: "check" }
+                  - { label: "Heart", value: "heart" }
+                  - { label: "Linked boxes", value: "attention" }
+                  - { label: "Star / spark", value: "spark" }
+              - { label: "Title", name: title, widget: string }
+              - { label: "Description", name: text, widget: text }
+
+      - name: join
+        label: "Join Us page"
+        file: "data/join.json"
+        format: json
+        fields:
+          - { label: "Intro text", name: intro, widget: text }
+          - { label: "Heading above the roles", name: roles_heading, widget: string }
+          - label: "Roles"
+            name: roles
+            widget: list
+            label_singular: "Role"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Description", name: description, widget: text }
+
+      - name: contact
+        label: "Contact page"
+        file: "data/contact.json"
+        format: json
+        fields:
+          - { label: "Intro text", name: intro, widget: text }
+          - label: "Contact details"
+            name: items
+            widget: list
+            label_singular: "Detail"
+            summary: "{{fields.label}}: {{fields.value}}"
+            fields:
+              - { label: "Label", name: label, widget: string, hint: "Example: Email" }
+              - { label: "Shown text", name: value, widget: string, hint: "Example: swandip.singha@gmail.com" }
+              - { label: "Link", name: link, widget: string, required: false, hint: "Optional. Email: mailto:name@example.com  ·  Website: https://..." }
+
+  # ======================== LISTS (publications, people, projects) ========================
+  - name: content
+    label: "Publications, People, Projects"
+    files:
+
+      # ---------------- PUBLICATIONS ----------------
+      - name: publications
+        label: "Publications"
+        file: "data/publications.json"
+        format: json
+        fields:
+          - label: "Publications"
+            name: items
+            widget: list
+            label_singular: "Publication"
+            add_to_top: true
+            summary: "{{fields.title}}"
+            fields:
+              - label: "Type"
+                name: type
+                widget: select
+                default: "J"
+                options:
+                  - { label: "Journal", value: "J" }
+                  - { label: "Conference", value: "C" }
+                  - { label: "Preprint", value: "P" }
+                  - { label: "Under review", value: "U" }
+              - { label: "Title", name: title, widget: string }
+              - { label: "Authors", name: authors, widget: string, hint: "Example: S. Singha, A. Chowdhury" }
+              - { label: "Venue / Year", name: venue, widget: string, hint: "Example: IEEE ICEIC, 2026 · oral presentation" }
+              - { label: "Link", name: link, widget: string, required: false, hint: "Paper URL. Leave empty if there is no link yet (no Read button will show)." }
+
+      # ---------------- PEOPLE ----------------
+      - name: people
+        label: "People"
+        file: "data/people.json"
+        format: json
+        fields:
+          - label: "Members"
+            name: members
+            widget: list
+            label_singular: "Member"
+            add_to_top: true
+            summary: "{{fields.name}} — {{fields.group}}"
+            fields:
+              - { label: "Name", name: name, widget: string }
+              - label: "Group"
+                name: group
+                widget: select
+                default: "Undergraduate Researchers"
+                options: ["Founder", "Faculty Advisors", "Graduate Researchers", "Undergraduate Researchers", "Collaborators", "Alumni"]
+              - { label: "Photo", name: photo, widget: image, required: false, choose_url: false, hint: "Square photo works best." }
+              - { label: "Role", name: role, widget: string, required: false, hint: "Example: Undergraduate Researcher" }
+              - label: "Info paragraphs"
+                name: details
+                widget: list
+                label_singular: "Paragraph"
+                required: false
+                hint: "Each paragraph is one block under the role. Press Enter inside a paragraph to start a new line."
+                field: { label: "Text", name: text, widget: text }
+              - { label: "Use the standard affiliation text style", name: affiliation_style, widget: boolean, default: true, hint: "Leave ON for new members." }
+              - { label: "Project", name: project, widget: string, required: false, hint: "Optional. Shown as a small tag." }
+              - label: "Links"
+                name: links
+                widget: list
+                label_singular: "Link"
+                required: false
+                fields:
+                  - label: "Type"
+                    name: label
+                    widget: select
+                    options: ["Scholar", "GitHub", "LinkedIn", "ResearchGate", "ORCID", "Website"]
+                  - { label: "URL", name: url, widget: string }
+
+      # ---------------- PROJECTS ----------------
+      - name: projects
+        label: "Projects"
+        file: "data/projects.json"
+        format: json
+        fields:
+          - label: "Projects"
+            name: items
+            widget: list
+            label_singular: "Project"
+            add_to_top: true
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Status", name: status, widget: string, required: false, hint: "Example: In Development · Confidential" }
+              - { label: "Description", name: description, widget: text }
