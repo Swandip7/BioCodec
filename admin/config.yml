@@ -6,8 +6,8 @@ backend:
   site_domain: hilarious-unicorn-4bff1e.netlify.app
 
 locale: en
-site_url: https://swandip7.github.io/BioCodec
-display_url: https://swandip7.github.io/BioCodec
+site_url: https://biocodec.pages.dev
+display_url: https://biocodec.pages.dev
 
 # Uploaded photos go into the existing "assets" folder
 media_folder: "assets"
