@@ -95,6 +95,27 @@
       ]
     },
     {
+      "name": "MD. Afif Ahsan Khan",
+      "group": "Undergraduate Researchers",
+      "photo": "/assets/Screenshot 2026-12-23 151014.png",
+      "role": "Undergraduate Researcher",
+      "details": [
+        "EEE, CUET\nResearch Assistant, BioCodec Lab"
+      ],
+      "affiliation_style": true,
+      "project": "Missing-lead risk control",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/u2102147-beep"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/afif-ahsan-khan-4a18b7282/"
+        }
+      ]
+    },
+    {
       "name": "Md Mahibul Haque",
       "group": "Undergraduate Researchers",
       "photo": "/assets/Screenshot 2026-12-23 150206.png",
@@ -112,31 +133,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/haque2102137"
-        }
-      ]
-    },
-    {
-      "name": "MAHJABIN SIDDIKA OYSHI",
-      "group": "Undergraduate Researchers",
-      "photo": "/assets/pasted-image-1798016404028.png",
-      "role": "Undergraduate Researcher",
-      "details": [
-        "Statistics ,SUST\nData Analytics TA, Ostad"
-      ],
-      "affiliation_style": true,
-      "project": "REHAB Adaptive Kinematic Assessment",
-      "links": [
-        {
-          "label": "Scholar",
-          "url": "https://scholar.google.com/citations?user=qqVB1jsAAAAJ&hl=en&oi=ao"
-        },
-        {
-          "label": "GitHub",
-          "url": "https://github.com/mahjabinoyshi"
-        },
-        {
-          "label": "LinkedIn",
-          "url": "https://www.linkedin.com/in/mahjabinoyshi/"
         }
       ]
     },
@@ -162,6 +158,31 @@
         {
           "label": "LinkedIn",
           "url": "https://www.linkedin.com/in/md-saidul-islam-96909b282/"
+        }
+      ]
+    },
+    {
+      "name": "MAHJABIN SIDDIKA OYSHI",
+      "group": "Undergraduate Researchers",
+      "photo": "/assets/pasted-image-1798016404028.png",
+      "role": "Undergraduate Researcher",
+      "details": [
+        "Statistics ,SUST\nData Analytics TA, Ostad"
+      ],
+      "affiliation_style": true,
+      "project": "REHAB Adaptive Kinematic Assessment",
+      "links": [
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?user=qqVB1jsAAAAJ&hl=en&oi=ao"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mahjabinoyshi"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/mahjabinoyshi/"
         }
       ]
     },
