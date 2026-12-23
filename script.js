@@ -42,6 +42,9 @@ if (burger && links) {
   links.addEventListener("click", e => { if (e.target.closest("a")) { links.classList.remove("open"); burger.setAttribute("aria-expanded", false); } });
 }
 
+/* ========= MENU: "About" now lives on the Home page ========= */
+$$('#links a[href="about.html"]').forEach(a => a.remove());
+
 /* ========= SOCIAL LINKS ========= */
 $$("[data-link]").forEach(a => { const u = SOCIAL[a.dataset.link]; if (u) { a.href = u; a.target = "_blank"; a.rel = "noopener"; } else a.remove(); });
 
