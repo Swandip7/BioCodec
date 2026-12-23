@@ -1,7 +1,8 @@
 {
-  "intro": "BioCodec Lab is an independent research initiative focused on developing reliable computational approaches for biomedical sensing.",
+  "intro": "BioCodec Lab is an independent, student-led research initiative in Bangladesh, focused on physiological signal processing and intelligent computing.",
   "paragraphs": [
-    "We are interested in the intersection of signal processing and intelligent computing, with an emphasis on methods that are robust, interpretable, and reproducible. Our work explores how computational models can move beyond benchmark performance toward reliable inference under real-world measurement conditions.",
-    "We aim to contribute open research and develop methods that are both technically rigorous and meaningful for practical biomedical applications."
+    "Wearable sensors enable continuous physiological monitoring, but motion artifacts, noise, physiological variability and differing recording conditions can compromise measurement reliability. Addressing these challenges requires methods that are evaluated on physiological fidelity and robustness as well as predictive accuracy.",
+    "We combine classical signal processing, mathematical modeling and deep learning to investigate physiological signal denoising, artifact mitigation, signal quality assessment, uncertainty quantification and physiological parameter estimation.",
+    "Our research emphasizes rigorous evaluation, reproducibility and generalization across recording conditions."
   ]
 }
