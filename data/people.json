@@ -1,31 +1,6 @@
 {
   "members": [
     {
-      "name": "MAHJABIN SIDDIKA OYSHI",
-      "group": "Undergraduate Researchers",
-      "photo": "/assets/WhatsApp Image 2026-12-17 at 10.35.19 PM.jpeg",
-      "role": "Undergraduate Researcher",
-      "details": [
-        "Statistics ,SUST\nData Analytics TA, Ostad"
-      ],
-      "affiliation_style": true,
-      "project": "REHAB Adaptive Kinematic Assessment",
-      "links": [
-        {
-          "label": "Scholar",
-          "url": "https://scholar.google.com/citations?user=qqVB1jsAAAAJ&hl=en&oi=ao"
-        },
-        {
-          "label": "GitHub",
-          "url": "https://github.com/mahjabinoyshi"
-        },
-        {
-          "label": "LinkedIn",
-          "url": "https://www.linkedin.com/in/mahjabinoyshi/"
-        }
-      ]
-    },
-    {
       "name": "Swandip Singha",
       "group": "Founder",
       "photo": "assets/swandip.png",
@@ -116,6 +91,31 @@
         {
           "label": "Scholar",
           "url": "https://scholar.google.com/citations?user=U7HsBd4AAAAJ&hl=en&oi=ao"
+        }
+      ]
+    },
+    {
+      "name": "MAHJABIN SIDDIKA OYSHI",
+      "group": "Undergraduate Researchers",
+      "photo": "/assets/WhatsApp Image 2026-12-17 at 10.35.19 PM.jpeg",
+      "role": "Undergraduate Researcher",
+      "details": [
+        "Statistics ,SUST\nData Analytics TA, Ostad"
+      ],
+      "affiliation_style": true,
+      "project": "REHAB Adaptive Kinematic Assessment",
+      "links": [
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?user=qqVB1jsAAAAJ&hl=en&oi=ao"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mahjabinoyshi"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/mahjabinoyshi/"
         }
       ]
     },
