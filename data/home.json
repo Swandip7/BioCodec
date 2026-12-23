@@ -3,7 +3,7 @@
   "headline_1": "Reliable Physiological",
   "headline_2": "Signal Analysis in",
   "headline_highlight": "Real-World Conditions",
-  "lead": "BioCodec Lab develops computational methods for understanding PPG and ECG signals in real-world wearable settings. Our research focuses on signal denoising, motion-artifact mitigation, signal quality assessment, and physiological parameter estimation using signal processing and machine learning.",
+  "lead": "Developing signal-processing-driven and learning-based methods for robust physiological sensing, computational modeling and reliable inference from wearable biosignals.",
   "primary_button_text": "Explore research",
   "primary_button_link": "research.html",
   "secondary_button_text": "Join the lab",
