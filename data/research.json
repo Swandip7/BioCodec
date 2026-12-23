@@ -1,25 +1,29 @@
 {
-  "intro": "Our research addresses four interconnected areas in robust physiological signal analysis, with the goal of improving reliable inference from real-world biosignals.",
+  "intro": "Our research addresses four interconnected areas, with the goal of developing reliable computational methods for physiological signal analysis under real-world recording conditions.",
   "cards": [
     {
       "icon": "wave",
-      "title": "Motion-artifact mitigation",
-      "text": "Developing methods for denoising PPG and ECG signals while preserving physiologically meaningful information, including beat timing, HRV, and waveform morphology."
+      "question": "How can we remove motion artifacts without distorting physiological information?",
+      "title": "Motion-Artifact Mitigation",
+      "text": "We develop methods to denoise PPG and ECG signals while preserving beat timing, heart-rate variability (HRV) and waveform morphology."
     },
     {
       "icon": "check",
-      "title": "Signal quality assessment",
-      "text": "Developing signal-quality assessment methods to identify unreliable segments and improve the robustness of downstream physiological inference."
+      "question": "Which signal segments can we trust?",
+      "title": "Signal Quality Assessment and Reliability",
+      "text": "We investigate methods to identify unreliable segments, assess measurement quality and improve the reliability of downstream physiological inference."
     },
     {
       "icon": "heart",
-      "title": "Wearable cardiovascular monitoring",
-      "text": "Investigating physiological parameter estimation and cardiovascular monitoring from wearable and smartphone-based sensing, including heart-rate estimation, arrhythmia classification, and non-invasive glucose assessment."
+      "question": "How reliably can wearable signals support monitoring in everyday conditions?",
+      "title": "Wearable Physiological Monitoring",
+      "text": "We develop computational methods for physiological parameter estimation, including heart-rate and blood-pressure estimation. We also investigate ECG-based arrhythmia classification and exploratory approaches to non-invasive glucose estimation."
     },
     {
       "icon": "attention",
-      "title": "Transformers & physiological modeling",
-      "text": "Applying attention-based architectures and physiological modeling to capture complex temporal dynamics, improve robustness to motion and measurement variability, and support controlled evaluation of learning-based methods."
+      "question": "How can models capture temporal patterns while remaining robust to variability?",
+      "title": "Physiological Time-Series Modeling",
+      "text": "We combine mathematical modeling and signal processing with modern neural architectures, including attention-based models and Transformers, to capture complex temporal dynamics and improve robustness to physiological and measurement variability."
     }
   ]
 }
