@@ -22,7 +22,7 @@
     {
       "icon": "attention",
       "title": "Physiological Time-Series Modeling",
-      "text": "We combine mathematical modeling and signal processing with modern neural architectures, including attention-based models and Transformers, to capture complex temporal dynamics and improve robustness to physiological and measurement variability.",
+      "text": "We combine mathematical modeling and signal processing with modern neural architectures, including convolutional and attention-based (Transformer) models, to capture complex temporal dynamics and improve robustness to physiological and measurement variability.",
       "question": "How can models capture temporal patterns while remaining robust to variability?"
     }
   ]
