@@ -95,6 +95,27 @@
       ]
     },
     {
+      "name": "Adhideb Mohajon",
+      "group": "Undergraduate Researchers",
+      "photo": "/assets/Screenshot 2026-12-23 151356.png",
+      "role": "Undergraduate Researcher",
+      "details": [
+        "EEE, CUET\nResearch Assistant, BioCodec Lab"
+      ],
+      "affiliation_style": true,
+      "project": "Missing-lead risk control",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/adhi2102140"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/adhideb-mohajon-3977b6457/"
+        }
+      ]
+    },
+    {
       "name": "MD. Afif Ahsan Khan",
       "group": "Undergraduate Researchers",
       "photo": "/assets/Screenshot 2026-12-23 151014.png",
