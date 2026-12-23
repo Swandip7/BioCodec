@@ -1,17 +1,54 @@
 {
   "members": [
     {
+      "name": "MAHJABIN SIDDIKA OYSHI",
+      "group": "Undergraduate Researchers",
+      "photo": "/assets/WhatsApp Image 2026-12-17 at 10.35.19 PM.jpeg",
+      "role": "Undergraduate Researcher",
+      "details": [
+        "Statistics ,SUST\nData Analytics TA, Ostad"
+      ],
+      "affiliation_style": true,
+      "project": "REHAB Adaptive Kinematic Assessment",
+      "links": [
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?user=qqVB1jsAAAAJ&hl=en&oi=ao"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mahjabinoyshi"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/mahjabinoyshi/"
+        }
+      ]
+    },
+    {
       "name": "Swandip Singha",
       "group": "Founder",
       "photo": "assets/swandip.png",
       "role": "Undergraduate Researcher",
-      "details": ["EEE, CUET", "Research Assistant, Sabuj Lab\nResearch Intern, ELITE Lab.AI"],
+      "details": [
+        "EEE, CUET",
+        "Research Assistant, Sabuj Lab\nResearch Intern, ELITE Lab.AI"
+      ],
       "affiliation_style": true,
       "project": "",
       "links": [
-        { "label": "Scholar", "url": "https://scholar.google.com/citations?user=nzGT804AAAAJ&hl=en" },
-        { "label": "GitHub", "url": "https://github.com/Swandip7" },
-        { "label": "LinkedIn", "url": "https://www.linkedin.com/in/swandip-singha-555528326/" }
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?user=nzGT804AAAAJ&hl=en"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Swandip7"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/swandip-singha-555528326/"
+        }
       ]
     },
     {
@@ -19,11 +56,16 @@
       "group": "Faculty Advisors",
       "photo": "assets/sabuj.png",
       "role": "Faculty Advisor",
-      "details": ["Associate Professor, BRAC University\nFormer Brain Pool Research Fellow, Hanyang University"],
+      "details": [
+        "Associate Professor, BRAC University\nFormer Brain Pool Research Fellow, Hanyang University"
+      ],
       "affiliation_style": true,
       "project": "",
       "links": [
-        { "label": "Scholar", "url": "https://scholar.google.com/citations?user=hSocsGoAAAAJ&hl=en" }
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?user=hSocsGoAAAAJ&hl=en"
+        }
       ]
     },
     {
@@ -31,11 +73,16 @@
       "group": "Faculty Advisors",
       "photo": "assets/aditta.jpg",
       "role": "Faculty Advisor",
-      "details": ["Assistant Professor, CUET\nFormer Ph.D. Researcher, Virginia Tech, Blacksburg, Virginia, USA"],
+      "details": [
+        "Assistant Professor, CUET\nFormer Ph.D. Researcher, Virginia Tech, Blacksburg, Virginia, USA"
+      ],
       "affiliation_style": true,
       "project": "",
       "links": [
-        { "label": "Scholar", "url": "https://scholar.google.com/citations?user=ZUOjH-MAAAAJ&hl=en" }
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?user=ZUOjH-MAAAAJ&hl=en"
+        }
       ]
     },
     {
@@ -43,11 +90,16 @@
       "group": "Faculty Advisors",
       "photo": "assets/afif.png",
       "role": "Faculty Advisor",
-      "details": ["Lecturer, IIUC\nResearch Mentor, CI Lab"],
+      "details": [
+        "Lecturer, IIUC\nResearch Mentor, CI Lab"
+      ],
       "affiliation_style": true,
       "project": "",
       "links": [
-        { "label": "Scholar", "url": "https://scholar.google.com/citations?hl=en&user=FvksBSwAAAAJ&view_op=list_works" }
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?hl=en&user=FvksBSwAAAAJ&view_op=list_works"
+        }
       ]
     },
     {
@@ -55,11 +107,16 @@
       "group": "Graduate Researchers",
       "photo": "assets/rifat.jpeg",
       "role": "Graduate Researcher",
-      "details": ["EEE, BRAC University\nResearch Assistant, Sabuj Lab"],
+      "details": [
+        "EEE, BRAC University\nResearch Assistant, Sabuj Lab"
+      ],
       "affiliation_style": false,
       "project": "Personalized Cardiovascular Digital Twin",
       "links": [
-        { "label": "Scholar", "url": "https://scholar.google.com/citations?user=U7HsBd4AAAAJ&hl=en&oi=ao" }
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?user=U7HsBd4AAAAJ&hl=en&oi=ao"
+        }
       ]
     },
     {
@@ -67,11 +124,16 @@
       "group": "Undergraduate Researchers",
       "photo": "assets/saidul.jpeg",
       "role": "Undergraduate Researcher",
-      "details": ["EEE, CUET\nResearch Assistant, BioCodec Lab"],
+      "details": [
+        "EEE, CUET\nResearch Assistant, BioCodec Lab"
+      ],
       "affiliation_style": true,
       "project": "Decision-Safe ECG Denoising",
       "links": [
-        { "label": "GitHub", "url": "https://github.com/saidulislam00" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/saidulislam00"
+        }
       ]
     },
     {
@@ -79,11 +141,16 @@
       "group": "Undergraduate Researchers",
       "photo": "assets/pranta.jpeg",
       "role": "Undergraduate Researcher",
-      "details": ["CSE, IIUC\nResearch Assistant, Foundry Lab"],
+      "details": [
+        "CSE, IIUC\nResearch Assistant, Foundry Lab"
+      ],
       "affiliation_style": false,
       "project": "Task-Aware ECG Denoising",
       "links": [
-        { "label": "Scholar", "url": "https://scholar.google.com/citations?user=ONsqg64AAAAJ&hl=en&oi=ao" }
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?user=ONsqg64AAAAJ&hl=en&oi=ao"
+        }
       ]
     }
   ]
