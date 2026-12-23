@@ -3,27 +3,27 @@
   "cards": [
     {
       "icon": "wave",
-      "question": "How can we remove motion artifacts without distorting physiological information?",
       "title": "Motion-Artifact Mitigation",
-      "text": "We develop methods to denoise PPG and ECG signals while preserving beat timing, heart-rate variability (HRV) and waveform morphology."
+      "text": "We develop methods to denoise PPG and ECG signals while preserving beat timing, heart-rate variability (HRV) and waveform morphology.",
+      "question": "How can we remove motion artifacts without distorting physiological information?"
     },
     {
       "icon": "check",
-      "question": "Which signal segments can we trust?",
       "title": "Signal Quality Assessment and Reliability",
-      "text": "We investigate methods to identify unreliable segments, assess measurement quality and improve the reliability of downstream physiological inference."
+      "text": "We investigate methods to identify unreliable segments, assess measurement quality and improve the reliability of downstream physiological inference.",
+      "question": "Which signal segments can we trust?"
     },
     {
       "icon": "heart",
-      "question": "How reliably can wearable signals support monitoring in everyday conditions?",
       "title": "Wearable Physiological Monitoring",
-      "text": "We develop computational methods for physiological parameter estimation, including heart-rate and blood-pressure estimation. We also investigate ECG-based arrhythmia classification and exploratory approaches to non-invasive glucose estimation."
+      "text": "We develop computational methods for physiological parameter estimation from wearable and smartphone-based signals, including heart-rate estimation under motion, with an emphasis on reliability across changing recording conditions. Related work investigates ECG-based arrhythmia classification and PPG-based non-invasive diabetes and glucose assessment.",
+      "question": "How reliably can wearable signals support monitoring in everyday conditions?"
     },
     {
       "icon": "attention",
-      "question": "How can models capture temporal patterns while remaining robust to variability?",
       "title": "Physiological Time-Series Modeling",
-      "text": "We combine mathematical modeling and signal processing with modern neural architectures, including attention-based models and Transformers, to capture complex temporal dynamics and improve robustness to physiological and measurement variability."
+      "text": "We combine mathematical modeling and signal processing with modern neural architectures, including attention-based models and Transformers, to capture complex temporal dynamics and improve robustness to physiological and measurement variability.",
+      "question": "How can models capture temporal patterns while remaining robust to variability?"
     }
   ]
 }
