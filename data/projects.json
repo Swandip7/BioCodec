@@ -1,13 +1,18 @@
 {
   "items": [
     {
-      "title": "Decision-Safe ECG Denoising",
+      "title": "REHAB_Adaptive_Kinematic_Assessment",
       "status": "In Development · Confidential",
+      "description": "Develops an uncertainty-aware deep learning framework to assess post-stroke upper-limb motor function from wearable kinematic signals using adaptive movement selection and Bayesian score fusion."
+    },
+    {
+      "title": "Decision-Safe ECG Denoising",
+      "status": "Under review · Confidential",
       "description": "Developing a risk-aware ECG denoising framework designed to improve signal quality while preserving diagnostic information."
     },
     {
       "title": "Task-Aware ECG Denoising",
-      "status": "In Development · Confidential",
+      "status": "Under review · Confidential",
       "description": "Developing a task-aware denoising framework to investigate how signal preprocessing affects downstream diagnostic performance."
     },
     {
