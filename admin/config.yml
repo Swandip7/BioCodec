@@ -2,7 +2,6 @@ backend:
   name: github
   repo: Swandip7/BioCodec
   branch: main
-  # REPLACE with the address of your Netlify site (used only for GitHub login), e.g. biocodec-login.netlify.app
   site_domain: hilarious-unicorn-4bff1e.netlify.app
 
 locale: en
@@ -68,9 +67,9 @@ collections:
                   - { label: "Heart", value: "heart" }
                   - { label: "Linked boxes", value: "attention" }
                   - { label: "Star / spark", value: "spark" }
+              - { label: "Question", name: question, widget: string, required: false }
               - { label: "Title", name: title, widget: string }
               - { label: "Description", name: text, widget: text }
-              - { label: "Question", name: question, widget: string, required: false }
 
       - name: join
         label: "Join Us page"
@@ -103,6 +102,101 @@ collections:
               - { label: "Label", name: label, widget: string, hint: "Example: Email" }
               - { label: "Shown text", name: value, widget: string, hint: "Example: swandip.singha@gmail.com" }
               - { label: "Link", name: link, widget: string, required: false, hint: "Optional. Email: mailto:name@example.com  ·  Website: https://..." }
+
+      - name: founder
+        label: "Founder page"
+        file: "data/founder.json"
+        format: json
+        fields:
+          - { label: "Name", name: name, widget: string }
+          - { label: "Title line", name: headline, widget: string }
+          - { label: "Degree line", name: subtitle, widget: string }
+          - { label: "Photo", name: photo, widget: image, required: false, choose_url: false, hint: "Square photo works best. Leave empty to show initials." }
+          - { label: "CV (PDF)", name: cv, widget: file, required: false, hint: "Upload a new PDF here whenever your CV changes." }
+          - label: "Profile links (icons)"
+            name: links
+            widget: list
+            label_singular: "Link"
+            summary: "{{fields.label}}"
+            fields:
+              - label: "Type"
+                name: label
+                widget: select
+                options: ["Google Scholar", "ResearchGate", "ORCID", "LinkedIn", "GitHub", "Kaggle", "Email", "Website"]
+              - { label: "URL", name: url, widget: string, hint: "For email use: mailto:name@example.com" }
+          - label: "About (paragraphs)"
+            name: bio
+            widget: list
+            label_singular: "Paragraph"
+            field: { label: "Text", name: text, widget: text }
+          - label: "Why BioCodec Lab was founded (paragraphs)"
+            name: founding
+            widget: list
+            label_singular: "Paragraph"
+            field: { label: "Text", name: text, widget: text }
+          - label: "Long-term vision (paragraphs)"
+            name: vision
+            widget: list
+            label_singular: "Paragraph"
+            field: { label: "Text", name: text, widget: text }
+          - label: "Research interests"
+            name: interests
+            widget: list
+            label_singular: "Interest"
+            field: { label: "Interest", name: interest, widget: string }
+          - label: "Education"
+            name: education
+            widget: list
+            label_singular: "Degree"
+            summary: "{{fields.degree}}"
+            fields:
+              - { label: "Degree", name: degree, widget: string }
+              - { label: "Institution", name: institution, widget: string }
+              - { label: "Period", name: period, widget: string, hint: "Example: 2023 – 2027 (expected)" }
+              - { label: "Note", name: note, widget: text, required: false, hint: "Optional: thesis title, supervisor, etc." }
+          - label: "Research experience"
+            name: experience
+            widget: list
+            label_singular: "Position"
+            summary: "{{fields.role}} — {{fields.organization}}"
+            fields:
+              - { label: "Role", name: role, widget: string }
+              - { label: "Organization", name: organization, widget: string }
+              - { label: "Location", name: location, widget: string, required: false }
+              - { label: "Period", name: period, widget: string, hint: "Example: Aug 2026 – Present" }
+              - { label: "Supervisor", name: supervisor, widget: string, required: false }
+              - label: "Key contributions"
+                name: points
+                widget: list
+                label_singular: "Point"
+                required: false
+                field: { label: "Text", name: text, widget: text }
+          - label: "Honors & awards"
+            name: honors
+            widget: list
+            label_singular: "Award"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Year", name: year, widget: string, required: false }
+              - { label: "Detail", name: detail, widget: string, required: false }
+          - label: "Presentations & service"
+            name: service
+            widget: list
+            label_singular: "Entry"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Year", name: year, widget: string, required: false }
+              - { label: "Detail", name: detail, widget: string, required: false }
+          - label: "Skills"
+            name: skills
+            widget: list
+            label_singular: "Skill group"
+            summary: "{{fields.group}}"
+            fields:
+              - { label: "Group", name: group, widget: string }
+              - { label: "Items", name: items, widget: text }
 
   # ======================== LISTS (publications, people, projects) ========================
   - name: content
@@ -175,7 +269,7 @@ collections:
                   - label: "Type"
                     name: label
                     widget: select
-                    options: ["Scholar", "GitHub", "LinkedIn", "ResearchGate", "ORCID", "Website"]
+                    options: ["Full profile", "Scholar", "GitHub", "LinkedIn", "ResearchGate", "ORCID", "Website"]
                   - { label: "URL", name: url, widget: string }
 
       # ---------------- PROJECTS ----------------
