@@ -149,11 +149,19 @@
         "EEE, CUET\nResearch Assistant, BioCodec Lab"
       ],
       "affiliation_style": true,
-      "project": "Decision-Safe ECG Denoising",
+      "project": "Missing-lead risk control",
       "links": [
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?user=SyzOV5YAAAAJ&hl=en"
+        },
         {
           "label": "GitHub",
           "url": "https://github.com/saidulislam00"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/md-saidul-islam-96909b282/"
         }
       ]
     },
