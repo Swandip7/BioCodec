@@ -44,9 +44,23 @@
     },
     {
       "type": "U",
+      "title": "TADE: Task-Aware Denoising of 12-Lead ECGs for Decision Preservation",
+      "authors": "S. Singha, P. Dhar, A. H. Irfan",
+      "venue": "Journal of Biomedical and Health Informatics (JBHI)",
+      "link": ""
+    },
+    {
+      "type": "U",
       "title": "BAFF-ECG: SNR-Conditioned ECG Denoising via Dirichlet Filter Fusion and Residual Gating",
       "authors": "S. Singha, A. Chowdhury",
       "venue": "Under review at Measurement",
+      "link": ""
+    },
+    {
+      "type": "U",
+      "title": "Risk-Controlled ECG Denoising for Downstream Decision Preservation",
+      "authors": "S. Singha, A. Chowdhury, R. C. C. Cheung, M. H. Chowdhury",
+      "venue": "Journal of Biomedical and Health Informatics (JBHI)",
       "link": ""
     }
   ]
