@@ -42,8 +42,8 @@ if (burger && links) {
   links.addEventListener("click", e => { if (e.target.closest("a")) { links.classList.remove("open"); burger.setAttribute("aria-expanded", false); } });
 }
 
-/* ========= MENU: "About" now lives on the Home page ========= */
-$$('#links a[href="about.html"]').forEach(a => a.remove());
+/* ========= MENU: About lives on Home, Projects live on Research (safety net for cached pages) ========= */
+$$('#links a[href="about.html"], #links a[href="projects.html"]').forEach(a => a.remove());
 
 /* ========= SOCIAL LINKS ========= */
 $$("[data-link]").forEach(a => { const u = SOCIAL[a.dataset.link]; if (u) { a.href = u; a.target = "_blank"; a.rel = "noopener"; } else a.remove(); });
@@ -135,7 +135,7 @@ pageData("#about", "data/about.json", d => {
 pageData("#research", "data/research.json", d => {
   setText("#research .sub", d.intro);
   const grid = $("#research .grid"); if (!grid || !(d.cards || []).length) return;
-  grid.innerHTML = d.cards.map(c => `<article class="card glass">${ICONS[c.icon] || ICONS.spark}<h3>${E(c.title)}</h3><p>${E(c.text)}</p></article>`).join("");
+  grid.innerHTML = d.cards.map(c => `<article class="card glass">${ICONS[c.icon] || ICONS.spark}<h3>${E(c.title)}</h3>${c.question ? `<p style="font-style:italic;margin-bottom:.6rem">${E(c.question)}</p>` : ""}<p>${E(c.text)}</p></article>`).join("");
 });
 
 pageData("#join", "data/join.json", d => {
