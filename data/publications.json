@@ -43,11 +43,11 @@
       "link": ""
     },
     {
-      "type": "U",
+      "type": "J",
       "title": "CEF: Classical Estimator Fusion for 5G NR SNR Estimation Under RF Impairments",
       "authors": "S. Singha, A. Chowdhury",
-      "venue": "Under review at IEEE WIRELESS COMMUNICATIONS LETTERS",
-      "link": ""
+      "venue": "IEEE WIRELESS COMMUNICATIONS LETTERS",
+      "link": "https://ieeexplore.ieee.org/document/11793663"
     }
   ]
 }
