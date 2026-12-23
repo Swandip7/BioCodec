@@ -1,0 +1,45 @@
+/* Founder page: extra styles only. The rest of the site's styles are untouched. */
+.f-wrap{display:grid;gap:1.25rem}
+
+/* header card */
+.f-head{display:grid;grid-template-columns:190px 1fr;gap:1.75rem;align-items:center;padding:1.75rem}
+.f-photo{width:190px;height:190px;border-radius:22px;object-fit:cover;display:block}
+.f-photo-empty{display:grid;place-items:center;font:800 3.2rem "Bricolage Grotesque",system-ui,sans-serif;color:#fff;background:linear-gradient(135deg,#17b8a2,#2a6fb0)}
+.f-name{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:clamp(2rem,4.2vw,2.9rem);line-height:1.08;letter-spacing:-.02em;margin:0 0 .4rem}
+.f-role{font-size:1.2rem;font-weight:600;margin:0 0 .25rem}
+.f-meta{opacity:.72;font-size:.95rem}
+.f-sub{margin:0 0 1.1rem}
+.f-links{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1.2rem}
+.f-icon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(120,140,160,.38);color:inherit;text-decoration:none;transition:color .2s,border-color .2s,transform .2s}
+.f-icon svg{width:21px;height:21px;fill:currentColor}
+.f-icon:hover,.f-icon:focus-visible{color:#17b8a2;border-color:#17b8a2;transform:translateY(-2px)}
+
+/* content cards */
+.f-sec{padding:1.6rem 1.75rem}
+.f-h{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.35rem;margin:0 0 1rem;padding-bottom:.6rem;border-bottom:2px solid rgba(23,184,162,.35);display:inline-block}
+.f-sec p{line-height:1.7;margin:0 0 .9rem}
+.f-sec p:last-child{margin-bottom:0}
+
+/* research interests */
+.f-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.55rem}
+.f-tags li{padding:.4rem .85rem;border-radius:999px;border:1px solid rgba(23,184,162,.4);background:rgba(23,184,162,.08);font-size:.95rem}
+
+/* education / experience */
+.f-item{padding-left:1rem;border-left:2px solid rgba(23,184,162,.4);margin:0 0 1.3rem}
+.f-item:last-child{margin-bottom:0}
+.f-item-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem;align-items:baseline}
+.f-item-top strong{font-size:1.05rem}
+.f-points{margin:.6rem 0 0;padding-left:1.15rem}
+.f-points li{line-height:1.6;margin:0 0 .45rem}
+.f-note{margin:.4rem 0 0}
+
+/* honors / service / skills */
+.f-list{list-style:none;margin:0;padding:0}
+.f-list li{line-height:1.6;padding:.4rem 0}
+.f-skill{margin:0 0 .6rem}
+
+@media (max-width:640px){
+  .f-head{grid-template-columns:1fr;justify-items:start;padding:1.4rem}
+  .f-photo{width:150px;height:150px}
+  .f-sec{padding:1.3rem 1.2rem}
+}
