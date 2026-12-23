@@ -36,17 +36,17 @@
       "link": "https://arxiv.org/abs/2609.16248"
     },
     {
+      "type": "P",
+      "title": "Photoplethysmography-based glucose estimation with feature selection",
+      "authors": "S. Singha, A. Chowdhury",
+      "venue": "bioRxiv",
+      "link": "https://www.biorxiv.org/content/10.64898/2026.10.07.757242v2"
+    },
+    {
       "type": "U",
       "title": "BAFF-ECG: SNR-Conditioned ECG Denoising via Dirichlet Filter Fusion and Residual Gating",
       "authors": "S. Singha, A. Chowdhury",
       "venue": "Under review at Measurement",
-      "link": ""
-    },
-    {
-      "type": "U",
-      "title": "Photoplethysmography-based glucose estimation with feature selection",
-      "authors": "S. Singha, A. Chowdhury",
-      "venue": "Under review at PLOS One",
       "link": ""
     }
   ]
