@@ -95,6 +95,27 @@
       ]
     },
     {
+      "name": "Md Mahibul Haque",
+      "group": "Undergraduate Researchers",
+      "photo": "/assets/Screenshot 2026-12-23 150206.png",
+      "role": "Undergraduate Researcher",
+      "details": [
+        "EEE, CUET\nResearch Assistant, BioCodec Lab"
+      ],
+      "affiliation_style": true,
+      "project": "Missing-lead risk control",
+      "links": [
+        {
+          "label": "Scholar",
+          "url": "https://scholar.google.com/citations?hl=en&view_op=list_works&authuser=4&gmla=AD5itAobNdGpDt11NHr9z8fzrTNwDjvgfYcMa1fx5SbVZ50W90UxjmfxkTcdezjXWfNm0ymsrhjWLYu4trJ5Ug&user=mUFyJ8sAAAAJ"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/haque2102137"
+        }
+      ]
+    },
+    {
       "name": "MAHJABIN SIDDIKA OYSHI",
       "group": "Undergraduate Researchers",
       "photo": "/assets/pasted-image-1798016404028.png",
