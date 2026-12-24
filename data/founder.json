@@ -88,23 +88,7 @@
       "points": []
     }
   ],
-  "honors": [
-    {
-      "title": "Kaggle Master",
-      "year": "2025",
-      "detail": "Peak global rank 73"
-    },
-    {
-      "title": "Global AI Hackathon",
-      "year": "2025",
-      "detail": "42nd place globally"
-    },
-    {
-      "title": "KUET CSE Fest Datathon",
-      "year": "2025",
-      "detail": "10th place out of 108 national teams"
-    }
-  ],
+  "honors": [],
   "service": [
     {
       "title": "Oral presentation (online), IEEE ICEIC 2026",
@@ -117,35 +101,10 @@
       "detail": "“MIT-BIH ECG Arrhythmia Multi-Class Classification Using AdamW-Optimized Deep Ensembles with SMOTE-Based Sampling”"
     },
     {
-      "title": "Peer reviewer, IEEE SPMB",
-      "year": "2026",
-      "detail": "Reviewed a conference paper for the IEEE Signal Processing in Medicine and Biology Symposium"
+      "title": "Peer reviewer, IEEE SPMB Symposium 2026",
+      "year": "",
+      "detail": ""
     }
   ],
-  "skills": [
-    {
-      "group": "Biosignal processing",
-      "items": "PPG/ECG processing, adaptive filtering, wavelets, denoising, HRV"
-    },
-    {
-      "group": "Machine learning",
-      "items": "PyTorch, TensorFlow, CNNs, Transformers, ensembles"
-    },
-    {
-      "group": "Explainable AI",
-      "items": "SHAP, LIME, TreeSHAP"
-    },
-    {
-      "group": "Programming",
-      "items": "Python, MATLAB, C/C++, LaTeX"
-    },
-    {
-      "group": "Scientific computing",
-      "items": "NumPy, Pandas, scikit-learn, Matplotlib, Google Colab"
-    },
-    {
-      "group": "Languages",
-      "items": "Fluent in English, Bengali"
-    }
-  ]
+  "skills": []
 }
