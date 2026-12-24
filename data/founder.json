@@ -3,7 +3,7 @@
   "headline": "Founder, BioCodec Lab",
   "subtitle": "B.Sc. in Electrical and Electronic Engineering, CUET",
   "photo": "assets/swandip.png",
-  "cv": "CV_Swandip_Singha.pdf",
+  "cv": "/assets/CV_S_Singha.pdf",
   "links": [
     {
       "label": "Google Scholar",
@@ -35,9 +35,10 @@
     }
   ],
   "bio": [
-    "Swandip Singha is the founder of BioCodec Lab and an undergraduate researcher in Electrical and Electronic Engineering at the Chittagong University of Engineering and Technology (CUET), Bangladesh, where he expects to complete his B.Sc. in 2027. His research develops machine learning and signal-processing methods for recovering reliable physiological information from wearable photoplethysmography (PPG) and electrocardiography (ECG) signals, with a focus on motion-artifact mitigation, signal quality assessment and Transformer-based modeling.",
-    "He was drawn to PPG and ECG because they offer a window into the body’s underlying physiological processes through measurable optical and electrical signals. His central interest is how signal processing and intelligent algorithms can recover meaningful physiological information from noisy, imperfect real-world measurements, and whether the resulting estimates remain physiologically faithful rather than merely accurate on a benchmark.",
-    "He is first author of seven manuscripts: two journal articles, two IEEE conference papers (both presented orally in 2026), one arXiv preprint and two manuscripts under review. His work includes MoWaveQFormer, a motion-conditioned, quality-gated Transformer for smartphone-based PPG heart-rate estimation; PPG-based frameworks for non-invasive diabetes assessment; and denoising methods designed to preserve heart-rate variability and diagnostic information. He has also reviewed a conference paper for IEEE SPMB 2026 and holds the Kaggle Master title."
+    "Swandip Singha is the founder of BioCodec Lab and an undergraduate researcher in Electrical and Electronic Engineering at the Chittagong University of Engineering and Technology (CUET), Bangladesh, expected to graduate in 2027. His research addresses a central challenge in physiological signal processing: extracting trustworthy information from biological signals when measurements are corrupted by noise, motion artifacts or other forms of degradation. He works primarily with PPG and ECG, combining signal-processing and learning-based approaches to denoising, artifact mitigation, signal quality assessment and physiological time-series modeling. He is also interested in extending these approaches to other biosignals, including EEG and EMG.",
+    "“Physiological signals carry the body’s story. If we learn to decode them faithfully, we can understand how the human body functions and responds with far greater precision.” — Swandip Singha",
+    "A question that guides his work is how to bridge the gap between predictive accuracy and physiological fidelity. A denoising algorithm should not simply suppress noise; it should preserve the waveform features that carry meaningful physiological information. A predictive model should account for signal quality and recognize when its input cannot support a reliable estimate. These questions motivate his work at the intersection of classical signal processing, mathematical modeling and deep learning, including Transformer-based architectures.",
+    "His research contributions include MoWaveQFormer, a motion-conditioned, quality-gated Transformer for smartphone-based PPG heart-rate estimation; ECG and PPG denoising methods designed to preserve diagnostically and physiologically relevant information; and research exploring PPG-based approaches to non-invasive diabetes screening. He has also co-led a systematic review of deep-learning approaches to ECG denoising, currently in preparation, examining how their performance and effectiveness are evaluated.\n\nHe has first-authored seven manuscripts: two journal articles, two IEEE conference papers presented orally in 2026, one arXiv preprint and two manuscripts under review. Beyond his research, he has served as a peer reviewer for IEEE SPMB 2026 and holds the Kaggle Master title."
   ],
   "founding": [
     "BioCodec Lab was founded in 2026 as an independent, student-led research initiative to advance reliable physiological sensing through signal processing, mathematical modeling and intelligent computing.",
