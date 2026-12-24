@@ -42,11 +42,11 @@
   ],
   "founding": [
     "BioCodec Lab was founded in 2026 as an independent, student-led research initiative to advance reliable physiological sensing through signal processing, mathematical modeling and intelligent computing.",
-    "Its founding was motivated by a central question: how can computational models remain physiologically meaningful and reliable despite noise, motion artifacts and real-world variability? The lab addresses this challenge through rigorous, reproducible experimentation and the development of robust, uncertainty-aware learning methods for biomedical and wearable sensing, evaluating models not only by predictive accuracy but also by their ability to preserve physiological fidelity."
+    "Its founding was motivated by one question: how can computational models remain physiologically meaningful and reliable despite noise, motion artifacts and real-world variability? The lab addresses this challenge through rigorous, reproducible experimentation and the development of robust, quality-aware learning methods for biomedical and wearable sensing, evaluating models not only by predictive accuracy but also by their ability to preserve physiological fidelity."
   ],
   "vision": [
     "BioCodec Lab is conceived as a long-term research program that will grow with Swandip’s career. Wherever his work as a researcher takes him, whether a university, a research institute or an industry research team, he aims to carry BioCodec forward as a group known for reliable, reproducible physiological sensing and for mentoring independent researchers.",
-    "Building on its foundation in physiological signal processing and intelligent computing, BioCodec aims to expand into uncertainty-aware learning, physiological digital twins and intelligent wearable systems. Its long-term mission is to advance both fundamental computational methodologies and practical biomedical applications through international collaboration, open-source research, and rigorous, reproducible experimentation. Code will be released alongside research publications to support transparency and reproducibility."
+    "Building on its foundation in physiological signal processing and intelligent computing, BioCodec aims to expand into uncertainty-aware learning, physiological digital twins and intelligent wearable systems, advancing both fundamental computational methods and practical biomedical applications through international collaboration and rigorous, reproducible experimentation. Code will be released alongside every publication to support transparency and reproducibility."
   ],
   "interests": [
     "Physiological Signal Processing (PPG and ECG)",
