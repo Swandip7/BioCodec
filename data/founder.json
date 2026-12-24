@@ -5,13 +5,34 @@
   "photo": "assets/swandip.png",
   "cv": "CV_Swandip_Singha.pdf",
   "links": [
-    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=nzGT804AAAAJ&hl=en" },
-    { "label": "ResearchGate", "url": "https://www.researchgate.net/profile/Swandip-Singha" },
-    { "label": "ORCID", "url": "https://orcid.org/0009-0007-8150-4102" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/swandip-singha-555528326/" },
-    { "label": "GitHub", "url": "https://github.com/Swandip7" },
-    { "label": "Kaggle", "url": "https://www.kaggle.com/swandipsingha" },
-    { "label": "Email", "url": "mailto:swandip.singha@gmail.com" }
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=nzGT804AAAAJ&hl=en"
+    },
+    {
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Swandip-Singha"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0007-8150-4102"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/swandip-singha-555528326/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Swandip7"
+    },
+    {
+      "label": "Kaggle",
+      "url": "https://www.kaggle.com/swandipsingha"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:swandip.singha@gmail.com"
+    }
   ],
   "bio": [
     "Swandip Singha is the founder of BioCodec Lab and an undergraduate researcher in Electrical and Electronic Engineering at the Chittagong University of Engineering and Technology (CUET), Bangladesh, where he expects to complete his B.Sc. in 2027. His research develops machine learning and signal-processing methods for recovering reliable physiological information from wearable photoplethysmography (PPG) and electrocardiography (ECG) signals, with a focus on motion-artifact mitigation, signal quality assessment and Transformer-based modeling.",
@@ -48,9 +69,7 @@
       "location": "Dhaka, Bangladesh",
       "period": "Aug 2026 – Present",
       "supervisor": "Dr. Saifur Rahman Sabuj",
-      "points": [
-        "Led the development, ablation studies and evaluation of MoWaveQFormer, a motion-conditioned, quality-gated Transformer for smartphone-based PPG heart-rate estimation, achieving 7.85 bpm MAE on a subject-independent split of BUT PPG v2.0 with about 816K parameters and sub-3-ms latency."
-      ]
+      "points": []
     },
     {
       "role": "Research Intern",
@@ -58,9 +77,7 @@
       "location": "Queens, NY, USA (remote)",
       "period": "May 2026 – Oct 2026",
       "supervisor": "Md. Kishor Morol",
-      "points": [
-        "Co-led a PRISMA-guided systematic review of 150 studies (2013–2026) on deep-learning-based ECG denoising. The review identified a reconstruction–decision gap: 74% of studies evaluate only on synthetic noise, 79% use a single lead and 73% never test downstream clinical impact. It proposes a five-part reporting standard (manuscript in preparation)."
-      ]
+      "points": []
     },
     {
       "role": "Undergraduate Researcher",
@@ -68,30 +85,63 @@
       "location": "Chattogram, Bangladesh",
       "period": "Apr 2024 – Mar 2026",
       "supervisor": "Asst. Prof. Aditta Chowdhury",
-      "points": [
-        "Developed PPG-based frameworks for non-invasive diabetes assessment that combine adaptive filtering, signal-quality assessment and interpretable feature selection, reaching 90.91% accuracy and 0.915 ROC-AUC for screening and R² = 0.410 for blood-glucose estimation.",
-        "Proposed BAFF-ECG, a Bayesian filter-fusion framework that combines Dirichlet attention with SNR-conditioned residual gating for ECG denoising (11.71 ± 0.77 dB output SNR, 0.917 cross-correlation).",
-        "Designed an attention-enhanced 1D-CNN encoder–decoder with an HRV-preserving loss for PPG denoising (27.88 dB SNR and 0.998 correlation on synthetic data).",
-        "Built an AdamW-optimized deep ensemble with SMOTE-based balancing for multiclass ECG arrhythmia classification, improving macro F1 from 0.74 to 0.86 over the baseline.",
-        "Developed CEF, a lightweight five-layer MLP that fuses receiver-observable features with classical SNR estimates for 5G NR channels under RF impairments (1.55–1.86 dB cross-CDL RMSE)."
-      ]
+      "points": []
     }
   ],
   "honors": [
-    { "title": "Kaggle Master", "year": "2025", "detail": "Peak global rank 73" },
-    { "title": "Global AI Hackathon", "year": "2025", "detail": "42nd place globally" },
-    { "title": "KUET CSE Fest Datathon", "year": "2025", "detail": "10th place out of 108 national teams" }
+    {
+      "title": "Kaggle Master",
+      "year": "2025",
+      "detail": "Peak global rank 73"
+    },
+    {
+      "title": "Global AI Hackathon",
+      "year": "2025",
+      "detail": "42nd place globally"
+    },
+    {
+      "title": "KUET CSE Fest Datathon",
+      "year": "2025",
+      "detail": "10th place out of 108 national teams"
+    }
   ],
   "service": [
-    { "title": "Oral presentation (online), IEEE ICEIC 2026", "year": "", "detail": "“1D-CNN-Based Denoising of PPG Signals for Preserving Heart Rate Variability Information”" },
-    { "title": "Oral presentation (online), IEEE QPAIN 2026", "year": "", "detail": "“MIT-BIH ECG Arrhythmia Multi-Class Classification Using AdamW-Optimized Deep Ensembles with SMOTE-Based Sampling”" },
-    { "title": "Peer reviewer, IEEE SPMB 2026", "year": "", "detail": "Reviewed a conference paper for the IEEE Signal Processing in Medicine and Biology Symposium" }
+    {
+      "title": "Oral presentation (online), IEEE ICEIC 2026",
+      "year": "",
+      "detail": "“1D-CNN-Based Denoising of PPG Signals for Preserving Heart Rate Variability Information”"
+    },
+    {
+      "title": "Oral presentation (online), IEEE QPAIN 2026",
+      "year": "",
+      "detail": "“MIT-BIH ECG Arrhythmia Multi-Class Classification Using AdamW-Optimized Deep Ensembles with SMOTE-Based Sampling”"
+    },
+    {
+      "title": "Peer reviewer, IEEE SPMB 2026",
+      "year": "",
+      "detail": "Reviewed a conference paper for the IEEE Signal Processing in Medicine and Biology Symposium"
+    }
   ],
   "skills": [
-    { "group": "Biosignal processing", "items": "PPG and ECG denoising, motion-artifact handling, signal quality assessment, adaptive filtering, wavelet transforms, heart-rate and HRV estimation" },
-    { "group": "Machine learning", "items": "PyTorch, TensorFlow, Keras, scikit-learn, 1D-CNNs, Transformers, ensemble learning, SHAP, LIME, TreeSHAP, SMOTE" },
-    { "group": "Programming", "items": "Python, MATLAB, C/C++, LaTeX" },
-    { "group": "Data and tools", "items": "Pandas, NumPy, Matplotlib, Seaborn, Google Colab" },
-    { "group": "Languages", "items": "Fluent in English, Bengali and Hindi" }
+    {
+      "group": "Biosignal processing",
+      "items": "PPG and ECG denoising, motion-artifact handling, signal quality assessment, adaptive filtering, wavelet transforms, heart-rate and HRV estimation"
+    },
+    {
+      "group": "Machine learning",
+      "items": "PyTorch, TensorFlow, Keras, scikit-learn, 1D-CNNs, Transformers, ensemble learning, SHAP, LIME, TreeSHAP, SMOTE"
+    },
+    {
+      "group": "Programming",
+      "items": "Python, MATLAB, C/C++, LaTeX"
+    },
+    {
+      "group": "Data and tools",
+      "items": "Pandas, NumPy, Matplotlib, Seaborn, Google Colab"
+    },
+    {
+      "group": "Languages",
+      "items": "Fluent in English, Bengali and Hindi"
+    }
   ]
 }
