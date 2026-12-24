@@ -111,6 +111,7 @@ collections:
           - { label: "Name", name: name, widget: string }
           - { label: "Title line", name: headline, widget: string }
           - { label: "Degree line", name: subtitle, widget: string }
+          - { label: "Status line (PhD interest)", name: status, widget: string, required: false, hint: "Optional. Shown under your degree line. Leave empty to hide." }
           - { label: "Photo", name: photo, widget: image, required: false, choose_url: false, hint: "Square photo works best. Leave empty to show initials." }
           - { label: "CV (PDF)", name: cv, widget: file, required: false, hint: "Upload a new PDF here whenever your CV changes." }
           - label: "Profile links (icons)"
