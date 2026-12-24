@@ -41,17 +41,18 @@
   ],
   "founding": [
     "BioCodec Lab was founded in 2026 as an independent, student-led research initiative to advance reliable physiological sensing through signal processing, mathematical modeling and intelligent computing.",
-    "It grew out of one central question: how can computational models remain physiologically meaningful and reliable despite noise, motion artifacts and real-world variability? The lab approaches this question through rigorous, reproducible experimentation and the development of robust, uncertainty-aware learning methods for biomedical and wearable sensing, evaluated on physiological fidelity as well as predictive accuracy."
+    "Its founding was motivated by a central question: how can computational models remain physiologically meaningful and reliable despite noise, motion artifacts and real-world variability? The lab addresses this challenge through rigorous, reproducible experimentation and the development of robust, uncertainty-aware learning methods for biomedical and wearable sensing, evaluating models not only by predictive accuracy but also by their ability to preserve physiological fidelity."
   ],
   "vision": [
-    "BioCodec Lab is conceived as a long-term research program rather than a single project. Swandip intends to develop it through his doctoral studies and, in a future faculty or research position, to continue it as the home of his own research group, where the students he supervises will carry out their work."
+    "BioCodec Lab is conceived as a long-term research program that will grow with Swandip’s career. Wherever his work as a researcher takes him, whether a university, a research institute or an industry research team, he aims to carry BioCodec forward as a group known for reliable, reproducible physiological sensing and for mentoring independent researchers.",
+    "Building on its foundation in physiological signal processing and intelligent computing, BioCodec aims to expand into uncertainty-aware learning, physiological digital twins and intelligent wearable systems. Its long-term mission is to advance both fundamental computational methodologies and practical biomedical applications through international collaboration, open-source research, and rigorous, reproducible experimentation. Code will be released alongside research publications to support transparency and reproducibility."
   ],
   "interests": [
     "Physiological Signal Processing (PPG and ECG)",
-    "Signal Denoising and Motion-Artifact Mitigation",
-    "Signal Quality Assessment and Reliability",
-    "Uncertainty Quantification and Reliable AI",
-    "Transformer-Based Biomedical Time-Series Modeling",
+    "Biomedical Signal Denoising and Artifact Mitigation",
+    "Signal Quality Assessment and Reliability Estimation",
+    "Uncertainty Quantification and Trustworthy AI",
+    "Deep Learning and Transformer-Based Time-Series Modeling",
     "Wearable Physiological Sensing and Monitoring"
   ],
   "education": [
