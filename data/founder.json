@@ -117,31 +117,35 @@
       "detail": "“MIT-BIH ECG Arrhythmia Multi-Class Classification Using AdamW-Optimized Deep Ensembles with SMOTE-Based Sampling”"
     },
     {
-      "title": "Peer reviewer, IEEE SPMB 2026",
-      "year": "",
+      "title": "Peer reviewer, IEEE SPMB",
+      "year": "2026",
       "detail": "Reviewed a conference paper for the IEEE Signal Processing in Medicine and Biology Symposium"
     }
   ],
   "skills": [
     {
       "group": "Biosignal processing",
-      "items": "PPG and ECG denoising, motion-artifact handling, signal quality assessment, adaptive filtering, wavelet transforms, heart-rate and HRV estimation"
+      "items": "PPG/ECG processing, adaptive filtering, wavelets, denoising, HRV"
     },
     {
       "group": "Machine learning",
-      "items": "PyTorch, TensorFlow, Keras, scikit-learn, 1D-CNNs, Transformers, ensemble learning, SHAP, LIME, TreeSHAP, SMOTE"
+      "items": "PyTorch, TensorFlow, CNNs, Transformers, ensembles"
+    },
+    {
+      "group": "Explainable AI",
+      "items": "SHAP, LIME, TreeSHAP"
     },
     {
       "group": "Programming",
       "items": "Python, MATLAB, C/C++, LaTeX"
     },
     {
-      "group": "Data and tools",
-      "items": "Pandas, NumPy, Matplotlib, Seaborn, Google Colab"
+      "group": "Scientific computing",
+      "items": "NumPy, Pandas, scikit-learn, Matplotlib, Google Colab"
     },
     {
       "group": "Languages",
-      "items": "Fluent in English, Bengali and Hindi"
+      "items": "Fluent in English, Bengali"
     }
   ]
 }
