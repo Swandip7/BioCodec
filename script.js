@@ -161,7 +161,7 @@ const founderRoot = $("#founder-root");
 if (founderRoot) {
   const FI = {
     "Google Scholar": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>',
-    "ResearchGate": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4.5" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="15.8" text-anchor="middle" font-size="9.5" font-weight="700" font-family="Arial,Helvetica,sans-serif" fill="currentColor">RG</text></svg>',
+    "ResearchGate": '<svg viewBox="0 0 24 24" aria-hidden="true"><text x="6.2" y="17.2" font-size="13" font-weight="700" font-family="Arial,Helvetica,sans-serif" fill="currentColor">R</text><text x="14.6" y="11.6" font-size="7.4" font-weight="700" font-family="Arial,Helvetica,sans-serif" fill="currentColor">G</text></svg>',
     "ORCID": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg>',
     "LinkedIn": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>',
     "GitHub": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>',
@@ -169,13 +169,18 @@ if (founderRoot) {
     "Email": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>',
     "Website": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.92 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2s.07-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z"/></svg>'
   };
+  const FCLASS = { "Google Scholar": "scholar", "ResearchGate": "researchgate", "ORCID": "orcid", "LinkedIn": "linkedin", "GitHub": "github", "Kaggle": "kaggle", "Email": "email", "Website": "website" };
   const paras = a => (a || []).filter(t => t && t.trim()).map(t => `<p>${E(t)}</p>`).join("");
   const meta = (...x) => x.filter(Boolean).join(" · ");
   const sec = (title, inner) => inner ? `<div class="f-sec glass"><h3 class="f-h">${E(title)}</h3>${inner}</div>` : "";
   const renderFounder = d => {
+    const mailLink = (d.links || []).find(l => l && l.label === "Email" && l.url);
+    const mailAddr = mailLink ? mailLink.url.replace(/^mailto:/i, "").trim() : "";
     const icons = (d.links || []).filter(l => l && l.url).map(l => {
-      const ext = /^https?:/i.test(l.url) ? ` target="_blank" rel="noopener"` : "";
-      return `<a class="f-icon" href="${E(l.url)}"${ext} aria-label="${E(l.label)}" title="${E(l.label)}">${FI[l.label] || FI.Website}</a>`;
+      const isMail = l.label === "Email";
+      const href = isMail && /^mailto:/i.test(l.url) ? `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(l.url.replace(/^mailto:/i, "").trim())}` : l.url;
+      const ext = /^https?:/i.test(href) ? ` target="_blank" rel="noopener"` : "";
+      return `<a class="f-icon f-${FCLASS[l.label] || "website"}" href="${E(href)}"${ext} aria-label="${E(l.label)}" title="${E(l.label)}">${FI[l.label] || FI.Website}</a>`;
     }).join("");
     const initials = String(d.name || "").split(/\s+/).map(w => w[0]).filter(Boolean).slice(0, 2).join("").toUpperCase();
     const photo = d.photo ? `<img class="f-photo" src="${E(d.photo)}" alt="${E(d.name)}">` : `<div class="f-photo f-photo-empty" aria-hidden="true">${E(initials)}</div>`;
@@ -183,7 +188,8 @@ if (founderRoot) {
     const head = `<div class="f-head glass">${photo}<div class="f-intro"><h1 class="f-name">${E(d.name)}</h1>` +
       (d.headline ? `<p class="f-role">${E(d.headline)}</p>` : "") +
       (d.subtitle ? `<p class="f-meta f-sub">${E(d.subtitle)}</p>` : "") +
-      (icons ? `<div class="f-links">${icons}</div>` : "") + cv + `</div></div>`;
+      (icons ? `<div class="f-links">${icons}</div>` : "") +
+      (mailAddr ? `<p class="f-meta f-mail">Email: <a href="mailto:${E(mailAddr)}">${E(mailAddr)}</a></p>` : "") + cv + `</div></div>`;
 
     const tags = (d.interests || []).filter(Boolean).length ? `<ul class="f-tags">${d.interests.filter(Boolean).map(t => `<li>${E(t)}</li>`).join("")}</ul>` : "";
     const edu = (d.education || []).filter(e => e && e.degree).map(e =>
