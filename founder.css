@@ -65,3 +65,7 @@
 .f-sec .f-quote{margin:1.3rem 0;padding:.3rem 0 .3rem 1.3rem;border-left:4px solid #17b8a2}
 .f-sec .f-quote p{font-size:1.15rem;font-style:italic;line-height:1.65;margin:0 0 .55rem}
 .f-sec .f-quote cite{display:block;font-style:normal;font-weight:600;font-size:.95rem;opacity:.8}
+
+/* "View publications" button: visible outline on the light card */
+.f-actions .btn.ghost{background:rgba(255,255,255,.65);border:2px solid #17b8a2;color:inherit;box-shadow:none}
+.f-actions .btn.ghost:hover,.f-actions .btn.ghost:focus-visible{background:rgba(23,184,162,.14);border-color:#0f9d8b}
