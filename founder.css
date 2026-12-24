@@ -46,6 +46,7 @@
 /* honors / service / skills */
 .f-list{list-style:none;margin:0;padding:0}
 .f-list li{line-height:1.6;padding:.4rem 0}
+.f-paper{margin-top:.15rem;line-height:1.5}
 .f-skill{margin:0 0 .6rem}
 
 @media (max-width:640px){
@@ -53,4 +54,3 @@
   .f-photo{width:150px;height:150px}
   .f-sec{padding:1.3rem 1.2rem}
 }
-.f-mail{display:none}

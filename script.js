@@ -174,8 +174,6 @@ if (founderRoot) {
   const meta = (...x) => x.filter(Boolean).join(" · ");
   const sec = (title, inner) => inner ? `<div class="f-sec glass"><h3 class="f-h">${E(title)}</h3>${inner}</div>` : "";
   const renderFounder = d => {
-    const mailLink = (d.links || []).find(l => l && l.label === "Email" && l.url);
-    const mailAddr = mailLink ? mailLink.url.replace(/^mailto:/i, "").trim() : "";
     const icons = (d.links || []).filter(l => l && l.url).map(l => {
       const isMail = l.label === "Email";
       const href = isMail && /^mailto:/i.test(l.url) ? `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(l.url.replace(/^mailto:/i, "").trim())}` : l.url;
@@ -188,8 +186,7 @@ if (founderRoot) {
     const head = `<div class="f-head glass">${photo}<div class="f-intro"><h1 class="f-name">${E(d.name)}</h1>` +
       (d.headline ? `<p class="f-role">${E(d.headline)}</p>` : "") +
       (d.subtitle ? `<p class="f-meta f-sub">${E(d.subtitle)}</p>` : "") +
-      (icons ? `<div class="f-links">${icons}</div>` : "") +
-      (mailAddr ? `<p class="f-meta f-mail">Email: <a href="mailto:${E(mailAddr)}">${E(mailAddr)}</a></p>` : "") + cv + `</div></div>`;
+      (icons ? `<div class="f-links">${icons}</div>` : "") + cv + `</div></div>`;
 
     const tags = (d.interests || []).filter(Boolean).length ? `<ul class="f-tags">${d.interests.filter(Boolean).map(t => `<li>${E(t)}</li>`).join("")}</ul>` : "";
     const edu = (d.education || []).filter(e => e && e.degree).map(e =>
@@ -201,7 +198,9 @@ if (founderRoot) {
         (x.supervisor ? `<div class="f-meta">Supervisor: ${E(x.supervisor)}</div>` : "") +
         (pts.length ? `<ul class="f-points">${pts.map(p => `<li>${E(p)}</li>`).join("")}</ul>` : "") + `</div>`;
     }).join("");
-    const list = a => { const r = (a || []).filter(h => h && h.title).map(h => `<li><strong>${E(h.title)}</strong>${(h.year || h.detail) ? `<span class="f-meta"> — ${E(meta(h.year, h.detail))}</span>` : ""}</li>`).join(""); return r ? `<ul class="f-list">${r}</ul>` : ""; };
+    const list = (a, split) => { const r = (a || []).filter(h => h && h.title).map(h => split
+      ? `<li><strong>${E(h.title)}</strong>${h.year ? `<span class="f-meta"> — ${E(h.year)}</span>` : ""}${h.detail ? `<div class="f-meta f-paper">${E(h.detail)}</div>` : ""}</li>`
+      : `<li><strong>${E(h.title)}</strong>${(h.year || h.detail) ? `<span class="f-meta"> — ${E(meta(h.year, h.detail))}</span>` : ""}</li>`).join(""); return r ? `<ul class="f-list">${r}</ul>` : ""; };
     const skills = (d.skills || []).filter(s => s && s.group).map(s => `<p class="f-skill"><strong>${E(s.group)}:</strong> ${E(s.items)}</p>`).join("");
 
     founderRoot.innerHTML = `<div class="f-wrap">` + head +
@@ -212,7 +211,7 @@ if (founderRoot) {
       sec("Education", edu) +
       sec("Research Experience", exp) +
       sec("Honors & Awards", list(d.honors)) +
-      sec("Presentations & Service", list(d.service)) +
+      sec("Presentations & Service", list(d.service, true)) +
       sec("Skills", skills) + `</div>`;
   };
   if (!founderRoot.children.length) founderRoot.innerHTML = `<p class="sub">Loading…</p>`;
